@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video Games</title>
+
+    <style>
+        #listbox {
+            width: 300px;
+            height: 500px;
+            border: 2px solid black;
+        }
+
+        #userinput {
+            width: 200px;
+            height: 30px;
+            font-size: 16px;
+        }
+
+        #gamenames {
+            list-style: none;
+            padding: 0;
+        }
+    </style>
+</head>
+</head>
+<body>
+    <div id="listbox">
+        <ul id="gamenames"></ul>
+    </div>
+
+    <input type="text" id="gameInput" placeholder="Enter game name or number" />
+
+    <button onclick="gamesSwitch()">Submit</button>
+
+    <script src="mid.js" defer></script>
+</body>
+</html>
